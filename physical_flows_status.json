@@ -1,115 +1,17 @@
 {
   "state": "OK",
-  "checked_at": "2026-11-28T11:47:34+00:00",
+  "checked_at": "2026-11-29T11:57:54+00:00",
   "timezone": "Europe/Budapest",
-  "requested_first_day": "2026-10-29",
-  "requested_last_day": "2026-11-28",
+  "requested_first_day": "2026-10-30",
+  "requested_last_day": "2026-11-29",
   "requested_delivery_days": 31,
   "unit": "MW",
-  "row_count": 32224,
+  "row_count": 32232,
   "historical_incomplete_pairs": [],
   "request_failures": [],
   "failure_categories": {},
   "coverage": [
     {
-      "day": "2026-10-29",
-      "direction": "HU>AT",
-      "rows": 96,
-      "complete": true,
-      "latest_end_utc": "2026-10-29T23:00:00Z"
-    },
-    {
-      "day": "2026-10-29",
-      "direction": "AT>HU",
-      "rows": 96,
-      "complete": true,
-      "latest_end_utc": "2026-10-29T23:00:00Z"
-    },
-    {
-      "day": "2026-10-29",
-      "direction": "HU>SK",
-      "rows": 96,
-      "complete": true,
-      "latest_end_utc": "2026-10-29T23:00:00Z"
-    },
-    {
-      "day": "2026-10-29",
-      "direction": "SK>HU",
-      "rows": 96,
-      "complete": true,
-      "latest_end_utc": "2026-10-29T23:00:00Z"
-    },
-    {
-      "day": "2026-10-29",
-      "direction": "HU>SI",
-      "rows": 96,
-      "complete": true,
-      "latest_end_utc": "2026-10-29T23:00:00Z"
-    },
-    {
-      "day": "2026-10-29",
-      "direction": "SI>HU",
-      "rows": 96,
-      "complete": true,
-      "latest_end_utc": "2026-10-29T23:00:00Z"
-    },
-    {
-      "day": "2026-10-29",
-      "direction": "HU>RO",
-      "rows": 96,
-      "complete": true,
-      "latest_end_utc": "2026-10-29T23:00:00Z"
-    },
-    {
-      "day": "2026-10-29",
-      "direction": "RO>HU",
-      "rows": 96,
-      "complete": true,
-      "latest_end_utc": "2026-10-29T23:00:00Z"
-    },
-    {
-      "day": "2026-10-29",
-      "direction": "HU>HR",
-      "rows": 96,
-      "complete": true,
-      "latest_end_utc": "2026-10-29T23:00:00Z"
-    },
-    {
-      "day": "2026-10-29",
-      "direction": "HR>HU",
-      "rows": 96,
-      "complete": true,
-      "latest_end_utc": "2026-10-29T23:00:00Z"
-    },
-    {
-      "day": "2026-10-29",
-      "direction": "HU>RS",
-      "rows": 24,
-      "complete": true,
-      "latest_end_utc": "2026-10-29T23:00:00Z"
-    },
-    {
-      "day": "2026-10-29",
-      "direction": "RS>HU",
-      "rows": 24,
-      "complete": true,
-      "latest_end_utc": "2026-10-29T23:00:00Z"
-    },
-    {
-      "day": "2026-10-29",
-      "direction": "HU>UA",
-      "rows": 24,
-      "complete": true,
-      "latest_end_utc": "2026-10-29T23:00:00Z"
-    },
-    {
-      "day": "2026-10-29",
-      "direction": "UA>HU",
-      "rows": 24,
-      "complete": true,
-      "latest_end_utc": "2026-10-29T23:00:00Z"
-    },
-    {
       "day": "2026-10-30",
       "direction": "HU>AT",
       "rows": 96,
@@ -2953,101 +2855,199 @@
     },
     {
       "day": "2026-11-28",
+      "direction": "HU>AT",
+      "rows": 96,
+      "complete": true,
+      "latest_end_utc": "2026-11-28T23:00:00Z"
+    },
+    {
+      "day": "2026-11-28",
+      "direction": "AT>HU",
+      "rows": 96,
+      "complete": true,
+      "latest_end_utc": "2026-11-28T23:00:00Z"
+    },
+    {
+      "day": "2026-11-28",
+      "direction": "HU>SK",
+      "rows": 96,
+      "complete": true,
+      "latest_end_utc": "2026-11-28T23:00:00Z"
+    },
+    {
+      "day": "2026-11-28",
+      "direction": "SK>HU",
+      "rows": 96,
+      "complete": true,
+      "latest_end_utc": "2026-11-28T23:00:00Z"
+    },
+    {
+      "day": "2026-11-28",
+      "direction": "HU>SI",
+      "rows": 96,
+      "complete": true,
+      "latest_end_utc": "2026-11-28T23:00:00Z"
+    },
+    {
+      "day": "2026-11-28",
+      "direction": "SI>HU",
+      "rows": 96,
+      "complete": true,
+      "latest_end_utc": "2026-11-28T23:00:00Z"
+    },
+    {
+      "day": "2026-11-28",
+      "direction": "HU>RO",
+      "rows": 96,
+      "complete": true,
+      "latest_end_utc": "2026-11-28T23:00:00Z"
+    },
+    {
+      "day": "2026-11-28",
+      "direction": "RO>HU",
+      "rows": 96,
+      "complete": true,
+      "latest_end_utc": "2026-11-28T23:00:00Z"
+    },
+    {
+      "day": "2026-11-28",
+      "direction": "HU>HR",
+      "rows": 96,
+      "complete": true,
+      "latest_end_utc": "2026-11-28T23:00:00Z"
+    },
+    {
+      "day": "2026-11-28",
+      "direction": "HR>HU",
+      "rows": 96,
+      "complete": true,
+      "latest_end_utc": "2026-11-28T23:00:00Z"
+    },
+    {
+      "day": "2026-11-28",
+      "direction": "HU>RS",
+      "rows": 24,
+      "complete": true,
+      "latest_end_utc": "2026-11-28T23:00:00Z"
+    },
+    {
+      "day": "2026-11-28",
+      "direction": "RS>HU",
+      "rows": 24,
+      "complete": true,
+      "latest_end_utc": "2026-11-28T23:00:00Z"
+    },
+    {
+      "day": "2026-11-28",
+      "direction": "HU>UA",
+      "rows": 24,
+      "complete": true,
+      "latest_end_utc": "2026-11-28T23:00:00Z"
+    },
+    {
+      "day": "2026-11-28",
+      "direction": "UA>HU",
+      "rows": 24,
+      "complete": true,
+      "latest_end_utc": "2026-11-28T23:00:00Z"
+    },
+    {
+      "day": "2026-11-29",
       "direction": "HU>AT",
       "rows": 50,
       "complete": false,
-      "latest_end_utc": "2026-11-28T11:30:00Z"
+      "latest_end_utc": "2026-11-29T11:30:00Z"
     },
     {
-      "day": "2026-11-28",
+      "day": "2026-11-29",
       "direction": "AT>HU",
       "rows": 50,
       "complete": false,
-      "latest_end_utc": "2026-11-28T11:30:00Z"
+      "latest_end_utc": "2026-11-29T11:30:00Z"
     },
     {
-      "day": "2026-11-28",
+      "day": "2026-11-29",
       "direction": "HU>SK",
-      "rows": 49,
+      "rows": 50,
       "complete": false,
-      "latest_end_utc": "2026-11-28T11:15:00Z"
+      "latest_end_utc": "2026-11-29T11:30:00Z"
     },
     {
-      "day": "2026-11-28",
+      "day": "2026-11-29",
       "direction": "SK>HU",
-      "rows": 49,
+      "rows": 50,
       "complete": false,
-      "latest_end_utc": "2026-11-28T11:15:00Z"
+      "latest_end_utc": "2026-11-29T11:30:00Z"
     },
     {
-      "day": "2026-11-28",
+      "day": "2026-11-29",
       "direction": "HU>SI",
-      "rows": 49,
+      "rows": 50,
       "complete": false,
-      "latest_end_utc": "2026-11-28T11:15:00Z"
+      "latest_end_utc": "2026-11-29T11:30:00Z"
     },
     {
-      "day": "2026-11-28",
+      "day": "2026-11-29",
       "direction": "SI>HU",
-      "rows": 49,
+      "rows": 50,
       "complete": false,
-      "latest_end_utc": "2026-11-28T11:15:00Z"
+      "latest_end_utc": "2026-11-29T11:30:00Z"
     },
     {
-      "day": "2026-11-28",
+      "day": "2026-11-29",
       "direction": "HU>RO",
-      "rows": 50,
+      "rows": 51,
       "complete": false,
-      "latest_end_utc": "2026-11-28T11:30:00Z"
+      "latest_end_utc": "2026-11-29T11:45:00Z"
     },
     {
-      "day": "2026-11-28",
+      "day": "2026-11-29",
       "direction": "RO>HU",
-      "rows": 50,
+      "rows": 51,
       "complete": false,
-      "latest_end_utc": "2026-11-28T11:30:00Z"
+      "latest_end_utc": "2026-11-29T11:45:00Z"
     },
     {
-      "day": "2026-11-28",
+      "day": "2026-11-29",
       "direction": "HU>HR",
-      "rows": 50,
+      "rows": 51,
       "complete": false,
-      "latest_end_utc": "2026-11-28T11:30:00Z"
+      "latest_end_utc": "2026-11-29T11:45:00Z"
     },
     {
-      "day": "2026-11-28",
+      "day": "2026-11-29",
       "direction": "HR>HU",
-      "rows": 50,
+      "rows": 51,
       "complete": false,
-      "latest_end_utc": "2026-11-28T11:30:00Z"
+      "latest_end_utc": "2026-11-29T11:45:00Z"
     },
     {
-      "day": "2026-11-28",
+      "day": "2026-11-29",
       "direction": "HU>RS",
       "rows": 12,
       "complete": false,
-      "latest_end_utc": "2026-11-28T11:00:00Z"
+      "latest_end_utc": "2026-11-29T11:00:00Z"
     },
     {
-      "day": "2026-11-28",
+      "day": "2026-11-29",
       "direction": "RS>HU",
       "rows": 12,
       "complete": false,
-      "latest_end_utc": "2026-11-28T11:00:00Z"
+      "latest_end_utc": "2026-11-29T11:00:00Z"
     },
     {
-      "day": "2026-11-28",
+      "day": "2026-11-29",
       "direction": "HU>UA",
       "rows": 12,
       "complete": false,
-      "latest_end_utc": "2026-11-28T11:00:00Z"
+      "latest_end_utc": "2026-11-29T11:00:00Z"
     },
     {
-      "day": "2026-11-28",
+      "day": "2026-11-29",
       "direction": "UA>HU",
       "rows": 12,
       "complete": false,
-      "latest_end_utc": "2026-11-28T11:00:00Z"
+      "latest_end_utc": "2026-11-29T11:00:00Z"
     }
   ],
   "note": "Raw directional measurements. Today contains published completed intervals only. Net export = HU outbound minus inbound; match exact UTC interval and resolution. Missing pairs are gaps, never zero."
