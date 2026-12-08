@@ -19,3 +19,5 @@ Rate_Date,Currency,Unit,HUF_Per_Unit,Source,Retrieved_UTC
 2026-12-04,USD,1,342.39,https://www.mnb.hu/en/arfolyamok/,2026-12-07T08:48:36+00:00
 2026-12-07,EUR,1,368.97,https://www.mnb.hu/en/arfolyamok/,2026-12-08T08:05:05+00:00
 2026-12-07,USD,1,340.06,https://www.mnb.hu/en/arfolyamok/,2026-12-08T08:05:05+00:00
+2026-12-08,EUR,1,368.57,https://www.mnb.hu/en/arfolyamok/,2026-12-08T20:45:48+00:00
+2026-12-08,USD,1,339.79,https://www.mnb.hu/en/arfolyamok/,2026-12-08T20:45:48+00:00
