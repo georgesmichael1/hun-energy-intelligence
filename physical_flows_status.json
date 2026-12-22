@@ -1,143 +1,81 @@
 {
   "state": "PARTIAL",
-  "checked_at": "2026-12-21T10:40:34+00:00",
+  "checked_at": "2026-12-22T10:18:06+00:00",
   "timezone": "Europe/Budapest",
-  "requested_first_day": "2026-11-21",
-  "requested_last_day": "2026-12-21",
+  "requested_first_day": "2026-11-22",
+  "requested_last_day": "2026-12-22",
   "requested_delivery_days": 31,
   "unit": "MW",
-  "row_count": 31974,
+  "row_count": 31757,
   "historical_incomplete_pairs": [
     {
-      "day": "2026-12-20",
-      "direction": "HU>AT",
-      "rows": 40,
+      "day": "2026-12-21",
+      "direction": "SK>HU",
+      "rows": 45,
       "complete": false,
-      "latest_end_utc": "2026-12-20T09:00:00Z"
+      "latest_end_utc": "2026-12-21T10:15:00Z"
     },
     {
-      "day": "2026-12-20",
-      "direction": "HU>RO",
-      "rows": 40,
+      "day": "2026-12-21",
+      "direction": "HU>SI",
+      "rows": 45,
       "complete": false,
-      "latest_end_utc": "2026-12-20T09:00:00Z"
+      "latest_end_utc": "2026-12-21T10:15:00Z"
+    },
+    {
+      "day": "2026-12-21",
+      "direction": "SI>HU",
+      "rows": 45,
+      "complete": false,
+      "latest_end_utc": "2026-12-21T10:15:00Z"
+    },
+    {
+      "day": "2026-12-21",
+      "direction": "HU>HR",
+      "rows": 46,
+      "complete": false,
+      "latest_end_utc": "2026-12-21T10:30:00Z"
+    },
+    {
+      "day": "2026-12-21",
+      "direction": "RS>HU",
+      "rows": 11,
+      "complete": false,
+      "latest_end_utc": "2026-12-21T10:00:00Z"
     }
   ],
   "request_failures": [
     {
-      "direction": "HU>AT",
+      "direction": "SK>HU",
       "category": "TRANSPORT",
       "reason": "API HTTP 599; saved intervals retained"
     },
     {
-      "direction": "HU>RO",
+      "direction": "HU>SI",
+      "category": "TRANSPORT",
+      "reason": "API HTTP 599; saved intervals retained"
+    },
+    {
+      "direction": "SI>HU",
+      "category": "TRANSPORT",
+      "reason": "API HTTP 599; saved intervals retained"
+    },
+    {
+      "direction": "HU>HR",
+      "category": "TRANSPORT",
+      "reason": "API HTTP 599; saved intervals retained"
+    },
+    {
+      "direction": "RS>HU",
       "category": "TRANSPORT",
       "reason": "API HTTP 599; saved intervals retained"
     }
   ],
   "failure_categories": {
-    "TRANSPORT": 2
+    "TRANSPORT": 5
   },
   "coverage": [
     {
-      "day": "2026-11-21",
-      "direction": "HU>AT",
-      "rows": 96,
-      "complete": true,
-      "latest_end_utc": "2026-11-21T23:00:00Z"
-    },
-    {
-      "day": "2026-11-21",
-      "direction": "AT>HU",
-      "rows": 96,
-      "complete": true,
-      "latest_end_utc": "2026-11-21T23:00:00Z"
-    },
-    {
-      "day": "2026-11-21",
-      "direction": "HU>SK",
-      "rows": 96,
-      "complete": true,
-      "latest_end_utc": "2026-11-21T23:00:00Z"
-    },
-    {
-      "day": "2026-11-21",
-      "direction": "SK>HU",
-      "rows": 96,
-      "complete": true,
-      "latest_end_utc": "2026-11-21T23:00:00Z"
-    },
-    {
-      "day": "2026-11-21",
-      "direction": "HU>SI",
-      "rows": 96,
-      "complete": true,
-      "latest_end_utc": "2026-11-21T23:00:00Z"
-    },
-    {
-      "day": "2026-11-21",
-      "direction": "SI>HU",
-      "rows": 96,
-      "complete": true,
-      "latest_end_utc": "2026-11-21T23:00:00Z"
-    },
-    {
-      "day": "2026-11-21",
-      "direction": "HU>RO",
-      "rows": 96,
-      "complete": true,
-      "latest_end_utc": "2026-11-21T23:00:00Z"
-    },
-    {
-      "day": "2026-11-21",
-      "direction": "RO>HU",
-      "rows": 96,
-      "complete": true,
-      "latest_end_utc": "2026-11-21T23:00:00Z"
-    },
-    {
-      "day": "2026-11-21",
-      "direction": "HU>HR",
-      "rows": 96,
-      "complete": true,
-      "latest_end_utc": "2026-11-21T23:00:00Z"
-    },
-    {
-      "day": "2026-11-21",
-      "direction": "HR>HU",
-      "rows": 96,
-      "complete": true,
-      "latest_end_utc": "2026-11-21T23:00:00Z"
-    },
-    {
-      "day": "2026-11-21",
-      "direction": "HU>RS",
-      "rows": 24,
-      "complete": true,
-      "latest_end_utc": "2026-11-21T23:00:00Z"
-    },
-    {
-      "day": "2026-11-21",
-      "direction": "RS>HU",
-      "rows": 24,
-      "complete": true,
-      "latest_end_utc": "2026-11-21T23:00:00Z"
-    },
-    {
-      "day": "2026-11-21",
-      "direction": "HU>UA",
-      "rows": 24,
-      "complete": true,
-      "latest_end_utc": "2026-11-21T23:00:00Z"
-    },
-    {
-      "day": "2026-11-21",
-      "direction": "UA>HU",
-      "rows": 24,
-      "complete": true,
-      "latest_end_utc": "2026-11-21T23:00:00Z"
-    },
-    {
       "day": "2026-11-22",
       "direction": "HU>AT",
       "rows": 96,
@@ -2884,9 +2822,9 @@
     {
       "day": "2026-12-20",
       "direction": "HU>AT",
-      "rows": 40,
-      "complete": false,
-      "latest_end_utc": "2026-12-20T09:00:00Z"
+      "rows": 96,
+      "complete": true,
+      "latest_end_utc": "2026-12-20T23:00:00Z"
     },
     {
       "day": "2026-12-20",
@@ -2926,9 +2864,9 @@
     {
       "day": "2026-12-20",
       "direction": "HU>RO",
-      "rows": 40,
-      "complete": false,
-      "latest_end_utc": "2026-12-20T09:00:00Z"
+      "rows": 96,
+      "complete": true,
+      "latest_end_utc": "2026-12-20T23:00:00Z"
     },
     {
       "day": "2026-12-20",
@@ -2982,23 +2920,23 @@
     {
       "day": "2026-12-21",
       "direction": "HU>AT",
-      "rows": 0,
-      "complete": false,
-      "latest_end_utc": null
+      "rows": 96,
+      "complete": true,
+      "latest_end_utc": "2026-12-21T23:00:00Z"
     },
     {
       "day": "2026-12-21",
       "direction": "AT>HU",
-      "rows": 45,
-      "complete": false,
-      "latest_end_utc": "2026-12-21T10:15:00Z"
+      "rows": 96,
+      "complete": true,
+      "latest_end_utc": "2026-12-21T23:00:00Z"
     },
     {
       "day": "2026-12-21",
       "direction": "HU>SK",
-      "rows": 45,
-      "complete": false,
-      "latest_end_utc": "2026-12-21T10:15:00Z"
+      "rows": 96,
+      "complete": true,
+      "latest_end_utc": "2026-12-21T23:00:00Z"
     },
     {
       "day": "2026-12-21",
@@ -3024,16 +2962,16 @@
     {
       "day": "2026-12-21",
       "direction": "HU>RO",
-      "rows": 0,
-      "complete": false,
-      "latest_end_utc": null
+      "rows": 96,
+      "complete": true,
+      "latest_end_utc": "2026-12-21T23:00:00Z"
     },
     {
       "day": "2026-12-21",
       "direction": "RO>HU",
-      "rows": 45,
-      "complete": false,
-      "latest_end_utc": "2026-12-21T10:15:00Z"
+      "rows": 96,
+      "complete": true,
+      "latest_end_utc": "2026-12-21T23:00:00Z"
     },
     {
       "day": "2026-12-21",
@@ -3045,16 +2983,16 @@
     {
       "day": "2026-12-21",
       "direction": "HR>HU",
-      "rows": 46,
-      "complete": false,
-      "latest_end_utc": "2026-12-21T10:30:00Z"
+      "rows": 96,
+      "complete": true,
+      "latest_end_utc": "2026-12-21T23:00:00Z"
     },
     {
       "day": "2026-12-21",
       "direction": "HU>RS",
-      "rows": 11,
-      "complete": false,
-      "latest_end_utc": "2026-12-21T10:00:00Z"
+      "rows": 24,
+      "complete": true,
+      "latest_end_utc": "2026-12-21T23:00:00Z"
     },
     {
       "day": "2026-12-21",
@@ -3066,16 +3004,114 @@
     {
       "day": "2026-12-21",
       "direction": "HU>UA",
-      "rows": 11,
-      "complete": false,
-      "latest_end_utc": "2026-12-21T10:00:00Z"
+      "rows": 24,
+      "complete": true,
+      "latest_end_utc": "2026-12-21T23:00:00Z"
     },
     {
       "day": "2026-12-21",
       "direction": "UA>HU",
-      "rows": 11,
+      "rows": 24,
+      "complete": true,
+      "latest_end_utc": "2026-12-21T23:00:00Z"
+    },
+    {
+      "day": "2026-12-22",
+      "direction": "HU>AT",
+      "rows": 44,
       "complete": false,
-      "latest_end_utc": "2026-12-21T10:00:00Z"
+      "latest_end_utc": "2026-12-22T10:00:00Z"
+    },
+    {
+      "day": "2026-12-22",
+      "direction": "AT>HU",
+      "rows": 44,
+      "complete": false,
+      "latest_end_utc": "2026-12-22T10:00:00Z"
+    },
+    {
+      "day": "2026-12-22",
+      "direction": "HU>SK",
+      "rows": 43,
+      "complete": false,
+      "latest_end_utc": "2026-12-22T09:45:00Z"
+    },
+    {
+      "day": "2026-12-22",
+      "direction": "SK>HU",
+      "rows": 0,
+      "complete": false,
+      "latest_end_utc": null
+    },
+    {
+      "day": "2026-12-22",
+      "direction": "HU>SI",
+      "rows": 0,
+      "complete": false,
+      "latest_end_utc": null
+    },
+    {
+      "day": "2026-12-22",
+      "direction": "SI>HU",
+      "rows": 0,
+      "complete": false,
+      "latest_end_utc": null
+    },
+    {
+      "day": "2026-12-22",
+      "direction": "HU>RO",
+      "rows": 44,
+      "complete": false,
+      "latest_end_utc": "2026-12-22T10:00:00Z"
+    },
+    {
+      "day": "2026-12-22",
+      "direction": "RO>HU",
+      "rows": 44,
+      "complete": false,
+      "latest_end_utc": "2026-12-22T10:00:00Z"
+    },
+    {
+      "day": "2026-12-22",
+      "direction": "HU>HR",
+      "rows": 0,
+      "complete": false,
+      "latest_end_utc": null
+    },
+    {
+      "day": "2026-12-22",
+      "direction": "HR>HU",
+      "rows": 44,
+      "complete": false,
+      "latest_end_utc": "2026-12-22T10:00:00Z"
+    },
+    {
+      "day": "2026-12-22",
+      "direction": "HU>RS",
+      "rows": 10,
+      "complete": false,
+      "latest_end_utc": "2026-12-22T09:00:00Z"
+    },
+    {
+      "day": "2026-12-22",
+      "direction": "RS>HU",
+      "rows": 0,
+      "complete": false,
+      "latest_end_utc": null
+    },
+    {
+      "day": "2026-12-22",
+      "direction": "HU>UA",
+      "rows": 10,
+      "complete": false,
+      "latest_end_utc": "2026-12-22T09:00:00Z"
+    },
+    {
+      "day": "2026-12-22",
+      "direction": "UA>HU",
+      "rows": 10,
+      "complete": false,
+      "latest_end_utc": "2026-12-22T09:00:00Z"
     }
   ],
   "note": "Raw directional measurements. Today contains published completed intervals only. Net export = HU outbound minus inbound; match exact UTC interval and resolution. Missing pairs are gaps, never zero."
