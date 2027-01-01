@@ -5,10 +5,6 @@ name: Hungary All Updates (3 jobs in parallel)
 # (03:30 Budapest, after the previous Budapest day is complete), physical flows daily 03:17 UTC.
 # A manual run starts all three jobs.
 on:
-  schedule:
-    - cron: '*/30 * * * *'
-    - cron: '30 2 * * *'
-    - cron: '17 3 * * *'
   workflow_dispatch:
 
 permissions:
